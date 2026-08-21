@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HKDSE THS Paper 2 Case Study Bank</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #0d9488;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #0f172a;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid var(--border);
+            margin-bottom: 20px;
+        }
+        h1 { color: var(--primary); margin-bottom: 5px; }
+        p.subtitle { color: #64748b; margin-top: 0; }
+        
+        .filters {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background: #e2e8f0;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .filter-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        .tag {
+            display: inline-block;
+            background: #ccfbf1;
+            color: #0f766e;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .card h3 { margin-top: 0; color: var(--primary); }
+        .dse-tip {
+            background: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 10px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+        .dse-tip strong { color: #15803d; }
+
+        /* Quiz Toggle Styling */
+        .quiz-box {
+            background: #fffbebfb;
+            border: 1px solid #fde68a;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🇭🇰 HKDSE THS Paper 2 Case Study Bank</h1>
+        <p class="subtitle">Real-World Hong Kong Examples for Level 5** Essay Writing</p>
+    </header>
+
+    <div class="quiz-box">
+        <strong>💡 S6 Paper 2 Essay Strategy:</strong> Markers penalize purely theoretical answers. Whenever you introduce a THS concept (e.g., <i>Resilience, Overtourism, Dynamic Pricing</i>), cite one real HK case study below to prove industry knowledge!
+    </div>
+
+    <!-- Category Filters -->
+    <div class="filters">
+        <button class="filter-btn active" onclick="filterCases('all')">All Examples</button>
+        <button class="filter-btn" onclick="filterCases('mod1')">Module I: Tourism</button>
+        <button class="filter-btn" onclick="filterCases('mod2')">Module II: Hospitality</button>
+        <button class="filter-btn" onclick="filterCases('mod5')">Module V: Trends</button>
+    </div>
+
+    <!-- Case Grid -->
+    <div class="grid" id="caseGrid">
+
+        <!-- Case 1 -->
+        <div class="card" data-category="mod1">
+            <span class="tag">Module I: Local Tourism & Attractions</span>
+            <h3>Ocean Park's Repositioning Strategy</h3>
+            <p><strong>Core Concept:</strong> Destination Life Cycle, Attraction Transformation, Eco-Tourism.</p>
+            <p><strong>HK Context:</strong> Shifted away from standard thrill rides toward eco-education, wellness retreats, and non-ride retail/dining experiences integrated with Water World.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Use this when answering questions on how mature attractions combat stagnation/decline without relying solely on massive capital expenditure.
+            </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div class="card" data-category="mod1">
+            <span class="tag">Module I: Transport & Destination Geography</span>
+            <h3>Hong Kong-Zhuhai-Macao Bridge (HZMB)</h3>
+            <p><strong>Core Concept:</strong> Multi-Destination Tourism, Accessibility, Carrying Capacity.</p>
+            <p><strong>HK Context:</strong> Facilitated high-volume excursionist (same-day) flows within the Greater Bay Area (GBA), boosting access to Lantau/Tung Chung while creating peak-hour traffic management challenges.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Ideal for questions examining the socio-economic impacts of transit infrastructure or the difference between tourist length of stay (overnight vs. excursionist spending).
+            </div>
+        </div>
+
+        <!-- Case 3 -->
+        <div class="card" data-category="mod5">
+            <span class="tag">Module V: Destination Marketing</span>
+            <h3>HKTB "Hello Hong Kong" & Mega-Events Strategy</h3>
+            <p><strong>Core Concept:</strong> Destination Branding, Integrated Marketing Communications (IMC), Public Relations.</p>
+            <p><strong>HK Context:</strong> Global marketing campaign featuring air ticket giveaways, VIP vouchers, and hosting high-profile international conferences/concerts at Kai Tak Sports Park to restore travel demand.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Cite this when evaluating NTO (National Tourism Organization) strategies to revive tourism post-crisis or boost destination competitive advantage.
+            </div>
+        </div>
+
+        <!-- Case 4 -->
+        <div class="card" data-category="mod1">
+            <span class="tag">Module I & Elective II: Theme Parks</span>
+            <h3>Hong Kong Disneyland Expansion & World of Frozen</h3>
+            <p><strong>Core Concept:</strong> Yield Management, Intellectual Property (IP) Integration, Capacity Allocation.</p>
+            <p><strong>HK Context:</strong> Launch of world-first immersive IP zones alongside multi-tiered dynamic ticket pricing (peak vs. regular calendar pricing) to maximize yield and spread guest traffic.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Use for questions on theme park revenue strategies, visitor flow management, or keeping guest experience high during peak seasons.
+            </div>
+        </div>
+
+        <!-- Case 5 -->
+        <div class="card" data-category="mod2">
+            <span class="tag">Module II: Accommodation & Sustainability</span>
+            <h3>Hong Kong Hotel Plastic Regulations & Green Initiatives</h3>
+            <p><strong>Core Concept:</strong> Sustainable Hospitality, Corporate Social Responsibility (CSR), Waste Minimization.</p>
+            <p><strong>HK Context:</strong> Hotels replacing single-use plastic toiletries/bottled water with refill dispensers, implementing smart room energy sensors, and achieving EarthCheck environmental certifications.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Perfect for Paper 2 essays on balancing hotel operational costs against consumer expectations for sustainable practices.
+            </div>
+        </div>
+
+        <!-- Case 6 -->
+        <div class="card" data-category="mod5">
+            <span class="tag">Module V: Smart Tourism & Tech</span>
+            <h3>Kai Tak Cruise Terminal & Smart City Integration</h3>
+            <p><strong>Core Concept:</strong> Infrastructure Capacity, Visitor Transit Logistics, Smart City Applications.</p>
+            <p><strong>HK Context:</strong> Deployment of real-time transit apps, dynamic taxi dispatch systems, and temporary shuttle routing during simultaneous mega-cruise arrivals.</p>
+            <div class="dse-tip">
+                <strong>Paper 2 Application Tip:</strong> Cite when answering questions about bottlenecks in cruise tourism operations and how smart logistics mitigate service bottlenecks.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function filterCases(category) {
+        // Update active button state
+        const buttons = document.querySelectorAll('.filter-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        // Filter cards
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            if (category === 'all' || card.getAttribute('data-category') === category) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
